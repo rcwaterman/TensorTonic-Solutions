@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Color to Grayscale](https://www.tensortonic.com/problems/color-to-grayscale?utm_source=github&utm_medium=community&utm_campaign=solutions) | Convert an RGB image to grayscale using weighted color channels while preserving its spatial dimensions. |
 | [Double Exponential Smoothing](https://www.tensortonic.com/problems/double-exponential-smoothing?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply Holt double exponential smoothing to a time series by updating level and trend components. |
 | [Expected Value (Discrete Distribution)](https://www.tensortonic.com/problems/expected-value-discrete?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the expected value of a discrete distribution from matched outcomes and normalized probabilities. |
 | [Gaussian Blur Kernel](https://www.tensortonic.com/problems/gaussian-blur-kernel?utm_source=github&utm_medium=community&utm_campaign=solutions) | Generate a normalized 2D Gaussian blur kernel from an odd kernel size and positive standard deviation. |
