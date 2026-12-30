@@ -13,22 +13,23 @@ This repository contains my personal solutions to these problems, automatically 
 <!-- tensortonic:start -->
 # Ryan Waterman's TensorTonic Solutions
 
-Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com).
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
 
 <p align="center">
   <img src="https://www.tensortonic.com/api/badge/watermanrw.svg" alt="TensorTonic Verified Solutions" width="100%" />
 </p>
 
-| Problem | Description | Link |
-|---|---|---|
-| Double Exponential Smoothing | Apply Holt double exponential smoothing to a time series by updating level and trend components. | https://www.tensortonic.com/problems/double-exponential-smoothing |
-| Implement Gradient Descent for a 1D Quadratic | Optimize a one-dimensional quadratic with iterative gradient descent and return the parameter trajectory. | https://www.tensortonic.com/problems/gradient-descent-quadratic |
-| Implement Leaky ReLU (with α) | Apply Leaky ReLU element-wise with a configurable negative slope while retaining positive inputs. | https://www.tensortonic.com/problems/leaky-relu |
-| Matrix Transpose | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. | https://www.tensortonic.com/problems/matrix-transpose |
-| Implement ReLU Activation | Apply the ReLU activation element-wise by replacing negative values with zero and preserving nonnegative inputs. | https://www.tensortonic.com/problems/relu-activation |
-| Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
-| Implement Swish Activation | Apply the Swish activation element-wise by multiplying each input by its sigmoid value. | https://www.tensortonic.com/problems/swish-activation |
-| Text Chunking | Split text into ordered chunks under the requested size and overlap rules without dropping content. | https://www.tensortonic.com/problems/text-chunking |
+| Problem | Description |
+|---|---|
+| [Double Exponential Smoothing](https://www.tensortonic.com/problems/double-exponential-smoothing?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply Holt double exponential smoothing to a time series by updating level and trend components. |
+| [Expected Value (Discrete Distribution)](https://www.tensortonic.com/problems/expected-value-discrete?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the expected value of a discrete distribution from matched outcomes and normalized probabilities. |
+| [Implement Gradient Descent for a 1D Quadratic](https://www.tensortonic.com/problems/gradient-descent-quadratic?utm_source=github&utm_medium=community&utm_campaign=solutions) | Optimize a one-dimensional quadratic with iterative gradient descent and return the parameter trajectory. |
+| [Implement Leaky ReLU (with α)](https://www.tensortonic.com/problems/leaky-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply Leaky ReLU element-wise with a configurable negative slope while retaining positive inputs. |
+| [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
+| [Implement ReLU Activation](https://www.tensortonic.com/problems/relu-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the ReLU activation element-wise by replacing negative values with zero and preserving nonnegative inputs. |
+| [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [Implement Swish Activation](https://www.tensortonic.com/problems/swish-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the Swish activation element-wise in NumPy by multiplying each input by its sigmoid, computed without overflow. |
+| [Text Chunking](https://www.tensortonic.com/problems/text-chunking?utm_source=github&utm_medium=community&utm_campaign=solutions) | Split text into ordered chunks under the requested size and overlap rules without dropping content. |
 
-View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/watermanrw)
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/watermanrw?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
