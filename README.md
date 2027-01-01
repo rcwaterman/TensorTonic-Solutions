@@ -36,6 +36,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 | [Implement Swish Activation](https://www.tensortonic.com/problems/swish-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the Swish activation element-wise in NumPy by multiplying each input by its sigmoid, computed without overflow. |
 | [Text Chunking](https://www.tensortonic.com/problems/text-chunking?utm_source=github&utm_medium=community&utm_campaign=solutions) | Split text into ordered chunks under the requested size and overlap rules without dropping content. |
+| [Word Count Dictionary](https://www.tensortonic.com/problems/word-count-dict?utm_source=github&utm_medium=community&utm_campaign=solutions) | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/watermanrw?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
